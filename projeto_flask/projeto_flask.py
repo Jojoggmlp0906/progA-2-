@@ -114,7 +114,7 @@ class Conta(ABC):
         }
 class Transacao:
     """Representa uma transação financeira associada a uma conta."""
-    TIPOS_VALIDOS = {"SAQUE", "DEPOSITO", "TRANSFERENCIA", "PIX", "TAXA", "RENDIMENTO"}
+    TIPOS_VALIDOS = {"SAQUE", "DEPOSITO", "TRANSFERENCIA"}
 
     def __init__(self, tipo: str, valor: float, data: datetime | None = None, descricao: str = ""):
         tipo_normalizado = tipo.strip().upper()
